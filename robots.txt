@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vtc.dopemedia.store/sitemap.xml
